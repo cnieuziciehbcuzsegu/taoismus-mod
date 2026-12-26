@@ -1,0 +1,10 @@
+{
+  "block.dao.zinnober_erz": "Cinnabar Ore",
+  "item.dao.zinnober": "Cinnabar",
+  "item.dao.talisman_papier": "Talisman Paper",
+  "item.dao.talisman_schutz": "Protection Talisman",
+  "item.dao.talisman_blitz": "Lightning Talisman",
+  "item.dao.talisman_eile": "Haste Talisman",
+  "message.dao.qi": "Qi: %s / %s",
+  "message.dao.no_qi": "Not enough Qi (need %s, have %s)"
+}

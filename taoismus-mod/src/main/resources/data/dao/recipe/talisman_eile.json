@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "dao:talisman_papier",
+    "dao:zinnober",
+    "minecraft:sugar"
+  ],
+  "result": {
+    "id": "dao:talisman_eile",
+    "count": 1
+  }
+}

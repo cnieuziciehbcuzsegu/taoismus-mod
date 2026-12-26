@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "dao",
+  "version": "${version}",
+  "name": "Der Weg des Dao",
+  "description": "Sammle Qi, meditiere und nutze Talismane.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "de.dao.mod.DaoMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

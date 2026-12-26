@@ -1,0 +1,10 @@
+{
+  "block.dao.zinnober_erz": "Zinnober-Erz",
+  "item.dao.zinnober": "Zinnober",
+  "item.dao.talisman_papier": "Talismanpapier",
+  "item.dao.talisman_schutz": "Schutz-Talisman",
+  "item.dao.talisman_blitz": "Blitz-Talisman",
+  "item.dao.talisman_eile": "Eile-Talisman",
+  "message.dao.qi": "Qi: %s / %s",
+  "message.dao.no_qi": "Zu wenig Qi (nötig: %s, vorhanden: %s)"
+}

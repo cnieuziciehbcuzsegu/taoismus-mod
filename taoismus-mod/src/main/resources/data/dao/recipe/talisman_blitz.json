@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "dao:talisman_papier",
+    "dao:zinnober",
+    "minecraft:copper_ingot"
+  ],
+  "result": {
+    "id": "dao:talisman_blitz",
+    "count": 1
+  }
+}
